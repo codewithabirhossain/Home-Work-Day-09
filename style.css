@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: lightblue;
+}
+h2{
+    margin: 20px;
+    margin-right: 20px;
+
+}
+/* Animation */
+.abir{
+    height: 150px;
+    width: 150px;
+    background-color: green;
+    margin: 20px;
+    border-radius: 15px;
+    background: linear-gradient(45deg,red,yellow,blue);
+    background-size: 300px 300px;
+    animation: move 6s infinite;
+}
+@keyframes move{
+    0%{
+        background-position: left;
+    }   
+    25%{
+        background-position: right;
+    
+    }
+    50%{
+        background-position: bottom;
+    }
+    75%{
+        background-position: top;
+    }
+    100%{
+        background-position: left;
+    }
+}
+/* Transition */
+.transition{
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    margin: 20px;
+    border-radius: 10px;
+    transition: 1s;
+}
+.transition:hover{
+    background-color: green;
+    transform: scale(1s);
+}
+/* Transform */
+.transform{
+    width: 150px;
+    height: 150px;
+    background-color: brown;
+    margin: 20px;
+    border-radius: 10px;
+}
+.transform:hover{
+    transform: rotate(20deg);
+    transition: 2s;
+}
